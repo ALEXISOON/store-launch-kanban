@@ -1,0 +1,10 @@
+# Copia este archivo como android/key.properties y completa los valores.
+# NO lo subas al repositorio (ya está en .gitignore), ni el keystore.
+#
+# Crear el keystore (una sola vez; guárdalo y respáldalo en un lugar seguro):
+#   keytool -genkey -v -keystore ~/store-launch-kanban-release.jks -keyalg RSA -keysize 2048 \
+#           -validity 10000 -alias kanban
+storePassword=CAMBIAR
+keyPassword=CAMBIAR
+keyAlias=kanban
+storeFile=/ruta/absoluta/a/store-launch-kanban-release.jks

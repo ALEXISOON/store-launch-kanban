@@ -1,0 +1,12 @@
+# Variante de DESARROLLO (usuarios demo y base expuesta en localhost):
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+services:
+  db:
+    ports:
+      - '127.0.0.1:5432:5432'
+  api:
+    environment:
+      NODE_ENV: development
+      SEED_DEMO_DATA: 'true'
+      DB_AUTO_CREATE: 'false'
+      LOG_LEVEL: debug
